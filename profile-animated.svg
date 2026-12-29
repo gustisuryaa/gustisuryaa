@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <title>Gusti Surya Aditama — UI/UX design and iOS development</title>
+  <defs>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="715" x2="1147">
+      <stop stop-color="#78f4da"/>
+      <stop offset=".55" stop-color="#84afff"/>
+      <stop offset="1" stop-color="#d9acff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      text { animation: reveal .85s ease-out backwards }
+      text:nth-child(2) { animation-delay: .12s }
+      text:nth-child(3) { animation-delay: .25s }
+      path { transform-origin: 0 130px; animation: pulse 3.6s ease-in-out infinite alternate }
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(7px) }
+    }
+    @keyframes pulse {
+      0% { transform: scaleY(.48) }
+      50% { transform: scaleY(1) }
+      100% { transform: scaleY(.68) }
+    }
+  </style>
+  <rect width="1200" height="260" rx="24" fill="#101728"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="56" y="83" fill="#78f4da" font-size="22" letter-spacing="4">@gustisuryaa</text>
+    <text x="53" y="153" fill="#f7f9ff" font-size="60" font-weight="700" letter-spacing="-2">Gusti Surya Aditama</text>
+    <text x="56" y="205" fill="#ccd7ef" font-size="28">UI/UX Design  ·  iOS Development</text>
+  </g>
+  <g stroke="url(#wave)" stroke-width="5" stroke-linecap="round">
+    <path style="animation-delay:-0.00s" d="M715 124v12 M803 112v36 M891 92v76 M979 52v156 M1067 114v32 "/>
+    <path style="animation-delay:-0.55s" d="M723 124v12 M811 105v50 M899 100v60 M987 57v146 M1075 113v34 "/>
+    <path style="animation-delay:-1.10s" d="M731 123v14 M819 97v66 M907 105v50 M995 65v130 M1083 113v34 "/>
+    <path style="animation-delay:-1.65s" d="M739 122v16 M827 88v84 M915 106v48 M1003 76v108 M1091 113v34 "/>
+    <path style="animation-delay:-2.20s" d="M747 121v18 M835 79v102 M923 103v54 M1011 87v86 M1099 115v30 "/>
+    <path style="animation-delay:-2.75s" d="M755 121v18 M843 72v116 M931 95v70 M1019 98v64 M1107 117v26 "/>
+    <path style="animation-delay:-3.30s" d="M763 121v18 M851 67v126 M939 85v90 M1027 107v46 M1115 120v20 "/>
+    <path style="animation-delay:-3.85s" d="M771 121v18 M859 66v128 M947 74v112 M1035 112v36 M1123 122v16 "/>
+    <path style="animation-delay:-4.40s" d="M779 120v20 M867 69v122 M955 63v134 M1043 115v30 M1131 123v14 "/>
+    <path style="animation-delay:-4.95s" d="M787 119v22 M875 75v110 M963 55v150 M1051 116v28 M1139 124v12 "/>
+    <path style="animation-delay:-5.50s" d="M795 117v26 M883 83v94 M971 51v158 M1059 115v30 M1147 124v12"/>
+  </g>
+</svg>
