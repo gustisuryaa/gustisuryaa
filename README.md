@@ -1,6 +1,9 @@
-<img src="./profile.svg" width="100%" alt="Gusti Surya Aditama — UI/UX Design and iOS Development" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile.svg">
+  <img src="./profile-animated.svg" width="100%" alt="Gusti Surya Aditama — UI/UX Design and iOS Development" />
+</picture>
 
-<h2 align="center">Hi, I’m Gusti! 👋</h2>
+<h2 align="center">Hi, I’m Gusti!</h2>
 
 <p align="center">
   I’m an Informatics student at <b>Universitas Islam Indonesia</b> with a focus on <b>UI/UX design</b> and <b>iOS development</b>. I sketch interfaces in Figma and bring them to life with SwiftUI. I also build web apps and explore data with Python.
